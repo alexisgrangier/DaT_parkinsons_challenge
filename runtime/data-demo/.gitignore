@@ -1,0 +1,6 @@
+# Local smoke-test data lives here but must never be committed / pushed.
+niftis/
+submission_format.csv
+test_labels.csv
+*.nii.gz
+!.gitkeep

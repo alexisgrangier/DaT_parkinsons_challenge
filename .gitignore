@@ -1,0 +1,23 @@
+# competition data — never commit (DrivenData rules)
+data/
+smoke_test_data_*.tar.gz
+*.nii.gz
+*.zip
+
+# model weights (>100 MB; share via GitHub Releases / HF Hub / Git LFS if needed)
+*.pt
+
+# secrets / envs
+.env
+.venv/
+venv/
+
+# junk
+.DS_Store
+.Rhistory
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OOF predictions embed the training labels
+oof.csv

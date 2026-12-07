@@ -1,0 +1,26 @@
+{
+  "spacing": [
+    2.0,
+    2.0,
+    2.0
+  ],
+  "img_size": [
+    96,
+    96,
+    96
+  ],
+  "model": "resnet18",
+  "in_channels": 1,
+  "preproc": "RAS+spacing+cropfg+padcrop+znorm_nonzero",
+  "n_folds": 5,
+  "cv_auc": 0.9469901285358234,
+  "fold_aucs": [
+    0.9372357723577236,
+    0.9346612466124662,
+    0.9523926447318164,
+    0.9501282261144759,
+    0.9656790527636819
+  ],
+  "prob_floor": 0.0001,
+  "prob_ceil": 0.9999
+}
